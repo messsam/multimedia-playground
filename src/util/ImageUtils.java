@@ -1,3 +1,6 @@
+package util;
+
+import img.Image;
 import java.awt.image.BufferedImage;
 
 public class ImageUtils {

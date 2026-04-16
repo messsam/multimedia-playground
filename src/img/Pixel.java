@@ -1,3 +1,5 @@
+package img;
+
 public class Pixel {
     private final byte RED, GREEN, BLUE;
 

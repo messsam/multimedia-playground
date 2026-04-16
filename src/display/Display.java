@@ -1,3 +1,8 @@
+package display;
+
+import img.Image;
+import img.Resolution;
+import util.ImageUtils;
 import javax.swing.*;
 import java.awt.*;
 import java.awt.image.BufferedImage;

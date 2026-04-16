@@ -1,3 +1,5 @@
+package img;
+
 public enum Resolution {
     SD(640, 360),
     HD(1280, 720),
